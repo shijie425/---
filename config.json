@@ -1,0 +1,17 @@
+{
+  "global_settings": {
+    "check_interval": 30,
+    "auto_start": false,
+    "minimize_to_tray": true
+  },
+  "applications": [
+    {
+      "name": "everything",
+      "path": "E:/桌面221118/everything/everything.exe",
+      "process_name": "everything.exe",
+      "check_interval": 30,
+      "startup_args": "",
+      "enabled": true
+    }
+  ]
+}

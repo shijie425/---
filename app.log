@@ -1,0 +1,37 @@
+2025-08-21 15:39:55,180 - SoftwareKeepAlive - INFO - 配置文件不存在，使用默认配置
+2025-08-21 15:39:55,181 - SoftwareKeepAlive - INFO - 配置文件保存成功: config.json
+2025-08-21 15:39:55,190 - SoftwareKeepAlive - INFO - 软件保活工具启动
+2025-08-21 15:40:05,299 - SoftwareKeepAlive - INFO - 软件保活工具退出
+2025-08-21 16:27:26,890 - SoftwareKeepAlive - INFO - 配置文件加载成功: config.json
+2025-08-21 16:27:26,892 - SoftwareKeepAlive - INFO - 软件保活工具启动
+2025-08-21 17:03:09,501 - SoftwareKeepAlive - INFO - 配置文件加载成功: config.json
+2025-08-21 17:03:09,503 - SoftwareKeepAlive - INFO - 软件保活工具启动
+2025-08-21 17:03:42,874 - SoftwareKeepAlive - INFO - 配置文件保存成功: config.json
+2025-08-21 17:03:42,875 - SoftwareKeepAlive - INFO - 添加应用程序配置: everything
+2025-08-21 17:03:56,060 - SoftwareKeepAlive - INFO - 开始监控所有应用程序
+2025-08-21 17:03:56,061 - SoftwareKeepAlive - INFO - 开始监控应用程序: everything
+2025-08-21 17:03:56,083 - SoftwareKeepAlive - WARNING - 检测到应用程序已停止: everything
+2025-08-21 17:03:56,085 - SoftwareKeepAlive - INFO - 用户启动监控
+2025-08-21 17:03:56,086 - SoftwareKeepAlive - INFO - 正在启动应用程序: everything
+2025-08-21 17:03:58,132 - SoftwareKeepAlive - INFO - 应用程序启动成功: everything
+2025-08-21 17:03:58,133 - SoftwareKeepAlive - INFO - 应用程序重启成功: everything
+2025-08-21 17:04:02,581 - SoftwareKeepAlive - INFO - 正在停止监控...
+2025-08-21 17:04:02,581 - SoftwareKeepAlive - INFO - 等待监控线程结束: everything
+2025-08-21 17:04:07,583 - SoftwareKeepAlive - INFO - 监控已停止
+2025-08-21 17:04:07,586 - SoftwareKeepAlive - INFO - 用户停止监控
+2025-08-21 17:04:08,902 - SoftwareKeepAlive - INFO - 开始监控所有应用程序
+2025-08-21 17:04:08,903 - SoftwareKeepAlive - INFO - 开始监控应用程序: everything
+2025-08-21 17:04:08,920 - SoftwareKeepAlive - INFO - 用户启动监控
+2025-08-21 17:04:38,949 - SoftwareKeepAlive - WARNING - 检测到应用程序已停止: everything
+2025-08-21 17:04:38,950 - SoftwareKeepAlive - INFO - 正在启动应用程序: everything
+2025-08-21 17:04:40,986 - SoftwareKeepAlive - INFO - 应用程序启动成功: everything
+2025-08-21 17:04:40,986 - SoftwareKeepAlive - INFO - 应用程序重启成功: everything
+2025-08-21 17:04:52,431 - SoftwareKeepAlive - INFO - 正在停止监控...
+2025-08-21 17:04:52,431 - SoftwareKeepAlive - INFO - 等待监控线程结束: everything
+2025-08-21 17:04:57,436 - SoftwareKeepAlive - INFO - 监控已停止
+2025-08-21 17:04:57,437 - SoftwareKeepAlive - INFO - 用户停止监控
+2025-08-21 17:04:58,177 - SoftwareKeepAlive - INFO - 停止监控应用程序: everything
+2025-08-21 17:05:00,884 - SoftwareKeepAlive - INFO - 软件保活工具退出
+2025-08-21 17:08:36,731 - SoftwareKeepAlive - INFO - 配置文件加载成功: config.json
+2025-08-21 17:08:36,733 - SoftwareKeepAlive - INFO - 软件保活工具启动
+2025-08-21 17:08:40,587 - SoftwareKeepAlive - INFO - 软件保活工具退出
